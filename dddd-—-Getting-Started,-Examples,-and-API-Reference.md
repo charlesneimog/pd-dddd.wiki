@@ -43,8 +43,6 @@ This tells Pd to load `xlab` for the patch. The `dddd` Lua module is then expect
 
 **Environment note:** The project targets Pure Data 0.57 and PlugData 0.9.4. This guide does not establish compatibility with older releases.
 
-**If Lua objects do not load:** Pd-Lua (`pdlua`) must also be available and loaded. Some environments include it; in Pd vanilla, it may need separate installation using Deken. Where needed, add `[declare -lib pdlua]` or configure `pdlua` to load at startup. This is a prerequisite for creating objects from `.pd_lua` files, not a second installation of `dddd`.
-
 ## 3. Create a Pd-Lua object
 
 A Pd-Lua object is a text file with the extension **`.pd_lua`**. The file contains Lua code that registers a Pd class. If the file is named `dddd.demo.pd_lua`, the class must also be called `dddd.demo`.
