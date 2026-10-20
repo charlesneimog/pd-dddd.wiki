@@ -1,7 +1,3 @@
-**A beginner-friendly guide to structured data in Pure Data using Lua**
-
-This guide is based on the supplied `dddd.lua` implementation and its `dddd.ex1.pd_lua` example. The installation workflow described here uses **xlab**, as requested by the project author. The code examples and API descriptions correspond to that implementation; they should be reviewed if the module is updated.
-
 ## 1. What is dddd?
 
 Pure Data (Pd) normally sends simple messages made of numbers and symbols. These messages are useful, but are not a convenient way to represent nested musical data, such as multiple chords in a progression or a rhythm tree.
